@@ -13,6 +13,8 @@
 - Límite de tamaño configurable (hoy 4096 fijo).
 - Cookie de sesión firmada además del ID aleatorio (hoy `helm` usa ID +
   hash en el store).
-- Tests con vectores formales de crypto y fuzzing del parser de cookies.
+- Tests con vectores formales de crypto y fuzzing del parser de cookies. El
+  plan tentativo está en
+  [enhancements/testing.md](enhancements/testing.md).
 - Integración con Inertia: el adapter de sesión vive en `helm`; `anchor` no
   necesita uno. Se revisará cuando se retome Inertia.

@@ -55,5 +55,7 @@ import anchor/cookies
 import anchor/crypto
 ```
 
-Ver [docs/design.md](docs/design.md), [docs/security.md](docs/security.md)
-y [docs/roadmap.md](docs/roadmap.md).
+Ver [docs/design.md](docs/design.md), [docs/security.md](docs/security.md),
+[docs/roadmap.md](docs/roadmap.md) y
+[docs/enhancements/testing.md](docs/enhancements/testing.md) (fuzzing
+tentativo del parser).
