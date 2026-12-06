@@ -14,7 +14,7 @@ discard c
 EOF
 
 cd "$root"
-if ! "$nimony" c -p:src -p:../stratus/src -p:../vessel/src -p:../jot/src \
+if ! "$nimony" c -p:src -p:../stratus/src -p:../vessel/src -p:../jot/src -p:../glyph/src \
     --depfile:"$tmp/dep.nif" "$tmp/probe.nim" >/dev/null 2>&1; then
   echo "anchor-check: FAIL (probe did not compile)"
   exit 1
