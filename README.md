@@ -28,6 +28,8 @@ src/anchor/crypto.nim     HMAC sign, ChaCha20-Poly1305 seal, key rings
 src/anchor/keys.nim       keysFromEnv
 src/anchor/http.nim       cookies(x), setCookie, deleteCookie
 src/anchor/csrf.nim       double-submit + Origin/Referer
+
+examples/                 # parseo, firmado, sellado, server y CSRF
 ```
 
 ## Defaults de seguridad
@@ -42,11 +44,19 @@ defensa en profundidad, no un reemplazo del token. Las respuestas del
 middleware agregan `Vary: Cookie` para que un cache compartido no mezcle
 tokens.
 
+## Ejemplos
+
+`examples/` tiene piezas standalone: parseo, firmado, sellado, el adapter
+HTTP y CSRF. Ver [examples/README.md](examples/README.md).
+
 ## Tests
 
 ```sh
 NIMONY=$HOME/Development/projects/nimony-src/bin/nimony ./ci/check.sh
 ```
+
+`ci/check.sh` compila todos los ejemplos y corre la integración de los
+servidores de cookies y CSRF.
 
 El core std-only se puede usar sin Stratus:
 
