@@ -52,7 +52,7 @@ HTTP y CSRF. Ver [examples/README.md](examples/README.md).
 ## Tests
 
 ```sh
-NIMONY=$HOME/Development/projects/nimony-src/bin/nimony ./ci/check.sh
+./ci/check.sh
 ```
 
 `ci/check.sh` compila todos los ejemplos y corre la integración de los

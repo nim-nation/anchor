@@ -14,7 +14,7 @@ servidores; los demás terminan solos.
 ## Correr
 
 ```sh
-NIMONY=$HOME/Development/projects/nimony-src/bin/nimony
+NIMONY=nimony
 
 # core, termina solo
 $NIMONY c -r examples/parse_cookies.nim
