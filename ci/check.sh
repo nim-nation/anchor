@@ -14,7 +14,7 @@ discard c
 EOF
 
 cd "$root"
-if ! "$nimony" c -p:src -p:../stratus/src -p:../vessel/src -p:../jot/src -p:../glyph/src \
+if ! "$nimony" c -p:src -p:deps/stratus/src -p:deps/vessel/src -p:deps/jot/src -p:deps/glyph/src \
     --depfile:"$tmp/dep.nif" "$tmp/probe.nim" >/dev/null 2>&1; then
   echo "anchor-check: FAIL (probe did not compile)"
   exit 1
@@ -42,6 +42,6 @@ if grep -Eq 'stratus|vessel|jot|helm|siphon|breeze' "$tmp/core.nif"; then
 fi
 
 "$root/ci/check_examples.sh"
-"$root/run-tests.sh"
-"$root/tests/examples_integration.sh"
+# Tests live in run-tests.sh, a separate CI job (test stage).
+# Integration: ci/integration.sh (integration job).
 echo "anchor-check: ok"

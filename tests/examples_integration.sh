@@ -16,10 +16,10 @@ fail() { echo "FAIL: $*"; exit 1; }
 
 cd "$root"
 "$nimony" c -o:"$tmp/server" \
-  -p:src -p:../stratus/src -p:../vessel/src -p:../jot/src \
+  -p:src -p:deps/stratus/src -p:deps/vessel/src -p:deps/jot/src \
   examples/server/main.nim >/dev/null
 "$nimony" c -o:"$tmp/csrf" \
-  -p:src -p:../stratus/src -p:../vessel/src -p:../jot/src \
+  -p:src -p:deps/stratus/src -p:deps/vessel/src -p:deps/jot/src \
   examples/csrf/main.nim >/dev/null
 
 wait_for() {

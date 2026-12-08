@@ -11,7 +11,7 @@ compile() {
   src=$1
   out=$2
   "$nimony" c -o:"$tmp/$out" \
-    -p:src -p:../stratus/src -p:../vessel/src -p:../jot/src -p:../glyph/src \
+    -p:src -p:deps/stratus/src -p:deps/vessel/src -p:deps/jot/src -p:deps/glyph/src \
     "$src" >/dev/null
 }
 

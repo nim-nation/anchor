@@ -5,6 +5,6 @@ nimony=${NIMONY:-nimony}
 cd "$root"
 mkdir -p bin
 "$nimony" c -o:bin/anchor-csrf \
-  -p:src -p:../stratus/src -p:../vessel/src -p:../jot/src \
+  -p:src -p:deps/stratus/src -p:deps/vessel/src -p:deps/jot/src \
   examples/csrf/main.nim
 exec ./bin/anchor-csrf
